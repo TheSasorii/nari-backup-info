@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy | Nari Backup</title>
+  <style>
+    :root{color-scheme:light dark;font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.65;color:#17233c;background:#f6f7fb}*{box-sizing:border-box}body{margin:0}main{max-width:760px;margin:0 auto;padding:56px 24px}h1{font-size:clamp(1.9rem,5vw,2.7rem);line-height:1.2}h2{font-size:1.25rem;margin-top:30px}a{color:#2357be;text-underline-offset:3px}footer{color:#526078;margin-top:36px;font-size:.9rem}@media(prefers-color-scheme:dark){:root{color:#e2e8f5;background:#141a29}a{color:#9dbdff}footer{color:#aab8d0}}
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="index.html">Nari Backup home</a></p>
+    <h1>Privacy policy</h1>
+    <p>Effective December 26, 2026</p>
+    <p>This policy describes Google Drive data use by Nari Backup, a personal encrypted backup utility operated by the owner of the Nari and Hime companion installation. It covers the backup utility, not the companion application's separate conversations or model services.</p>
+    <h2>Data access and purpose</h2>
+    <p>Upon the operator's authorization, Nari Backup uses the Google Drive API through rclone with the <code>https://www.googleapis.com/auth/drive.file</code> scope. It creates, lists, reads back and manages only its own backup archives, associated file and folder metadata, and non-secret restoration instructions. It does not request full access to the operator's Google Drive.</p>
+    <h2>Encryption and storage</h2>
+    <p>Memory archives are encrypted using AES-256-GCM on the operator's server before upload. The encryption key is held separately from Google Drive and is not included in the archive or uploaded by the utility. OAuth credentials and tokens are stored in the operator-controlled rclone configuration, not in the backup archives. The backup utility also retains encrypted local copies to allow retries after a failed upload.</p>
+    <h2>Use and sharing</h2>
+    <p>Google Drive data is used exclusively to store, verify, retain and recover the operator's encrypted backups and accompanying restoration files. Google Drive is the storage provider. The backup utility does not sell Google user data, use it for advertising or AI model training, or send Google Drive data to an AI model or another external service. No backups, private notes, OAuth credentials or recovery keys are published on this website.</p>
+    <h2>Retention and deletion</h2>
+    <p>After a successful new upload and verification, the utility moves its verified Drive archives older than 90 days to Google Drive Trash, subject to Google's Trash handling. The operator can delete files or empty Trash manually. The utility does not delete unrelated Drive files. The operator is responsible for separately stored recovery keys, exported copies and manual backups.</p>
+    <h2>User control</h2>
+    <p>The operator can stop scheduled backups, delete the backup files, or revoke OAuth access at <a href="https://myaccount.google.com/permissions">Google Account permissions</a>. Revocation stops further authorized access; the operator can still manage existing files directly in Google Drive.</p>
+    <h2>Contact</h2>
+    <p>For questions or requests about Nari Backup or its data handling, use the user support email associated with the Nari Backup Google OAuth consent screen.</p>
+    <footer><a href="index.html">Return to application home</a></footer>
+  </main>
+</body>
+</html>

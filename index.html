@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nari Backup</title>
+  <style>
+    :root{color-scheme:light dark;font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6;color:#17233c;background:#f6f7fb}*{box-sizing:border-box}body{margin:0}main{max-width:760px;margin:0 auto;padding:72px 24px}h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:0 0 20px}h2{font-size:1.25rem;margin-top:32px}p,li{max-width:70ch}a{color:#2357be;text-underline-offset:3px}nav{margin-top:32px}footer{margin-top:48px;color:#526078;font-size:.9rem}@media(prefers-color-scheme:dark){:root{color:#e2e8f5;background:#141a29}a{color:#9dbdff}footer{color:#aab8d0}}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Nari Backup</h1>
+    <p>Nari Backup is a personal automated backup utility for the Nari and Hime companion application. It creates encrypted copies of the owner's memory files and transfers them to the owner's Google Drive account.</p>
+    <h2>How it works</h2>
+    <ul>
+      <li>The memory snapshot is encrypted on the owner's server before upload.</li>
+      <li>Google Drive access is limited to the application's own backup files using the <code>drive.file</code> permission.</li>
+      <li>Backups are scheduled daily; verified archives older than 90 days are moved to Google Drive Trash.</li>
+      <li>The recovery key is kept separately from Google Drive.</li>
+    </ul>
+    <p>This utility is intended for its individual operator, not as a public backup service. No companion source code, private memories, credentials, or backup files are published on this website.</p>
+    <nav><a href="privacy.html">Privacy policy and Google Drive data use</a></nav>
+    <footer>Contact: use the user support email displayed on the Nari Backup Google OAuth consent screen.</footer>
+  </main>
+</body>
+</html>
